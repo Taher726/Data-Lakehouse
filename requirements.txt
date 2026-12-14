@@ -1,0 +1,10 @@
+# Imposed stack (exact versions from the project brief)
+deltalake==1.6.6
+duckdb==2.0.0
+pyarrow==26.0.1
+# File readers (not in the imposed list: justify in the slides)
+pandas>=2.2
+openpyxl>=3.1
+# Notebook environment
+jupyterlab>=4.0
+ipykernel>=6.29

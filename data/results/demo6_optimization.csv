@@ -1,0 +1,4 @@
+stage,version,files,size_mb,files_that_may_contain_the_code,median_query_ms
+1. before optimization,39,40,3.09,40,13.1
+2. after compact,40,7,1.96,7,8.4
+3. after Z-order on code_municipalite,41,6,1.89,1,8.0
